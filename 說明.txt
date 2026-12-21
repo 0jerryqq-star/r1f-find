@@ -1,0 +1,8 @@
+鋁模找料王（Unity 專案）
+
+玩法數值（一次搬幾片、手多長、走多快）：Assets\Scripts\FindGame.cs 最上面
+模型資料：Assets\Resources\stage.bytes（由 khi-tshu 的 13F、R1F 轉出來）
+
+build.bat         只輸出網頁版到 web 資料夾
+第一次上傳.bat    第一次建 GitHub 連結用（只要做一次）
+部署找料王.bat    輸出 + 上傳 GitHub（Vercel 自動更新）

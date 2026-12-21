@@ -1,0 +1,11 @@
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
+.vs/
+*.csproj
+*.sln
+*.slnx
+build.log
+build_status.txt
