@@ -34,11 +34,11 @@ public class Worker
         return g.transform;
     }
 
-    public Worker(Material m)
+    public Worker(Material m, Color? v = null, Color? ht = null, Color? j = null)
     {
         mat = m;
-        Color vest = new Color(1f, .42f, .08f), tape = new Color(.93f, .95f, .8f), jean = new Color(.16f, .22f, .36f), skin = new Color(.80f, .58f, .43f),
-              shirt = new Color(.30f, .34f, .40f), boot = new Color(.20f, .15f, .11f), hat = new Color(1f, .82f, .12f), glove = new Color(.85f, .85f, .80f), belt = new Color(.35f, .22f, .12f);
+        Color vest = v ?? new Color(1f, .42f, .08f), tape = new Color(.93f, .95f, .8f), jean = j ?? new Color(.16f, .22f, .36f), skin = new Color(.80f, .58f, .43f),
+              shirt = new Color(.30f, .34f, .40f), boot = new Color(.20f, .15f, .11f), hat = ht ?? new Color(1f, .82f, .12f), glove = new Color(.85f, .85f, .80f), belt = new Color(.35f, .22f, .12f);
         root = new GameObject("Worker").transform;
         body = Node("body", root, new Vector3(0, .90f, 0));
         Node("torso", body, Vector3.zero, Lathe(new[] { -.04f, 0f, .06f, .07f, .20f, .25f, .38f, .43f, .53f, .59f }, new[] { .0f, .165f, .17f, .172f, .175f, .18f, .20f, .20f, .17f, .06f }, 1.05f, .66f,
